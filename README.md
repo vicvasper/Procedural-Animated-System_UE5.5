@@ -1,6 +1,5 @@
 # Procedural Animated System_UE5.5
  
-(WORK IN PROGRESS)
 </BR>
 </BR>
 
