@@ -1,6 +1,9 @@
-// Fill out your copyright notice in the Description page of Project Settings.
+// Copyright (c) Victor Rivas Perez. All Rights Reserved.
 
 #include "ProceduralNanoBots.h"
+
 #include "Modules/ModuleManager.h"
 
-IMPLEMENT_PRIMARY_GAME_MODULE( FDefaultGameModuleImpl, ProceduralNanoBots, "ProceduralNanoBots" );
+DEFINE_LOG_CATEGORY(LogProceduralNanoBots);
+
+IMPLEMENT_PRIMARY_GAME_MODULE(FDefaultGameModuleImpl, ProceduralNanoBots, "ProceduralNanoBots");
